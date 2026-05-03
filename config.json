@@ -1,4 +1,7 @@
 {
+	"log": {
+		"loglevel": "warning"
+	},
   "inbound": {
     "port": 10001,
     "listen":"127.0.0.1",
