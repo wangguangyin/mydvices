@@ -6,8 +6,8 @@ COPY index.html /usr/share/nginx/html/index.html
 EXPOSE 80
 ENTRYPOINT ["sh", "-c"]
 CMD ["\
-sed -i \"s/myid/$id/g\" /etc/v2ray/config.json && \
-sed -i \"s/9999/$alterId/g\" /etc/v2ray/config.json && \
+sed -i \"s/myid/$ID/g\" /etc/v2ray/config.json && \
+sed -i \"s/9999/$ALTERID/g\" /etc/v2ray/config.json && \
 nginx & \
 exec /usr/bin/v2ray run -c /etc/v2ray/config.json \
 "]
